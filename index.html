@@ -119,7 +119,10 @@
     overflow: hidden; white-space: nowrap;
   }
   .statusbar .k { color: var(--green-bright); }
-  .statusbar .live { margin-left: auto; color: var(--green-bright); display: flex; align-items: center; gap: 6px; }
+  .statusbar .credit { margin-left: auto; }
+  .statusbar .credit a { color: var(--green-bright); text-decoration: none; }
+  .statusbar .credit a:hover { text-decoration: underline; }
+  .statusbar .live { color: var(--green-bright); display: flex; align-items: center; gap: 6px; }
   .statusbar .live .b { width: 7px; height: 7px; background: var(--green-bright); animation: blink 1.4s step-end infinite; }
 
   /* ---------- Ticker ---------- */
@@ -203,6 +206,9 @@
   }
 
   @media (max-width: 767px) {
+    /* Phones: the header already shows the count, so the status bar keeps just the credit and LIVE */
+    .statusbar > span:not(.credit):not(.live) { display: none; }
+    .statusbar { gap: 14px; letter-spacing: .04em; }
     .brand { top: 10px; }
     .controls { bottom: calc(var(--sheet-peek, 96px) + var(--statusbar) + var(--ticker) + 12px); }
     #panel {
@@ -263,6 +269,7 @@
     <span><span class="k">LNG</span> —</span>
     <span><span class="k">Z</span> —</span>
     <span><span class="k">N</span> — COMPANIES</span>
+    <span class="credit">BUILT BY <a href="https://www.instagram.com/nelsonxlee" target="_blank" rel="noopener">NELSON LEE</a> @ <a href="https://mvci.holdings" target="_blank" rel="noopener">MAPLE VENTURES</a></span>
     <span class="live"><span class="b"></span>LIVE</span>
   </div>
 
@@ -635,6 +642,7 @@ function set3D(on) {
 }
 
 // ---------- Status bar (throttled to one update per frame) ----------
+const CREDIT_HTML = `<span class="credit">BUILT BY <a href="https://www.instagram.com/nelsonxlee" target="_blank" rel="noopener">NELSON LEE</a> @ <a href="https://mvci.holdings" target="_blank" rel="noopener">MAPLE VENTURES</a></span>`;
 let sbQueued = false;
 function startStatusBar() {
   const update = () => {
@@ -645,6 +653,7 @@ function startStatusBar() {
       `<span><span class="k">LNG</span> ${c.lng.toFixed(4)}</span>` +
       `<span><span class="k">Z</span> ${z.toFixed(1)}</span>` +
       `<span><span class="k">N</span> ${COMPANIES.length} COMPANIES</span>` +
+      CREDIT_HTML +
       `<span class="live"><span class="b"></span>LIVE</span>`;
   };
   map.on("move", () => { if (!sbQueued) { sbQueued = true; requestAnimationFrame(update); } });

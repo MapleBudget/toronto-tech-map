@@ -723,5 +723,12 @@
     "address": "4711 Yonge St, North York, ON",
     "lat": 43.759647, "lng": -79.409922,
     "funding": { "type": "Series C", "amount": "$620M" }
+  },
+  {
+    "name": "Maple Ventures",
+    "domain": "mvci.holdings",
+    "address": "8 Spadina Ave, Toronto, ON",
+    "lat": 43.642983, "lng": -79.394527,
+    "funding": { "type": "Bootstrapped" }
   }
 ]
