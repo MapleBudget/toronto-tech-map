@@ -716,5 +716,12 @@
     "address": "Near Union Station, Toronto, ON",
     "lat": 43.644709, "lng": -79.380135,
     "funding": { "type": "Series B", "amount": "$50M" }
+  },
+  {
+    "name": "1Password",
+    "domain": "1password.com",
+    "address": "4711 Yonge St, North York, ON",
+    "lat": 43.759647, "lng": -79.409922,
+    "funding": { "type": "Series C", "amount": "$620M" }
   }
 ]

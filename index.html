@@ -315,7 +315,7 @@
 // Served over http.server (python3 -m http.server) — companies.json is fetch()'d at startup,
 // which is exactly why opening this file via file:// will NOT work (CORS / fetch blocked).
 const HOME = { center: [-79.3957, 43.6444], zoom: 14.8, pitch: 0, bearing: 0 };
-const CORE_BBOX = [-79.46, 43.62, -79.34, 43.68]; // [minLng, minLat, maxLng, maxLat]
+const CORE_BBOX = [-79.46, 43.62, -79.34, 43.77]; // [minLng, minLat, maxLng, maxLat]
 const FORM_ENDPOINT = "https://formsubmit.co/ajax/nelson@trysolarium.com";
 
 const isMobile = () => window.matchMedia("(max-width: 767px)").matches;
@@ -330,7 +330,7 @@ const map = new maplibregl.Map({
   style: "https://tiles.openfreemap.org/styles/liberty",
   center: HOME.center, zoom: HOME.zoom, pitch: 0, bearing: 0,
   antialias: true, maxPitch: 70,
-  maxBounds: [[-79.48, 43.60], [-79.32, 43.70]],
+  maxBounds: [[-79.48, 43.60], [-79.32, 43.79]],
   minZoom: 12.5,
   attributionControl: { compact: true },
 });

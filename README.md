@@ -69,7 +69,7 @@ An array of company objects. This is the file 95% of contributions will touch.
 | `tag` | ⬜ | Short descriptor shown when there's no funding amount. |
 | `careers` | ⬜ | Hiring page URL. Renders a `[HIRING]` chip in the popover. |
 
-**Coordinate Validation:** every entry must sit within the bounding box `[-79.46, 43.62]` → `[-79.34, 43.68]`. Entries outside it are skipped at load with a console warning. Use [latlong.net](https://www.latlong.net/) or right-click → "What's here?" in Google Maps to get coordinates from an address.
+**Coordinate Validation:** every entry must sit within the bounding box `[-79.46, 43.62]` → `[-79.34, 43.77]` (downtown, stretching north to North York). Entries outside it are skipped at load with a console warning. Use [latlong.net](https://www.latlong.net/) or right-click → "What's here?" in Google Maps to get coordinates from an address.
 
 ### `ticker.json`
 
