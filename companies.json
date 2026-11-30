@@ -604,5 +604,47 @@
     "domain": "chatforceai.com",
     "lat": 43.660814, "lng": -79.385856,
     "funding": { "type": "Pre-Seed", "amount": "$2.1M" }
+  },
+  {
+    "name": "Prodigy Education",
+    "domain": "prodigygame.com",
+    "lat": 43.645341, "lng": -79.383934,
+    "funding": { "type": "Growth", "amount": "$125M" }
+  },
+  {
+    "name": "GPTZero",
+    "domain": "gptzero.me",
+    "lat": 43.655292, "lng": -79.386558,
+    "funding": { "type": "Series A", "amount": "$13.5M" }
+  },
+  {
+    "name": "Zown",
+    "domain": "zown.ca",
+    "lat": 43.638963, "lng": -79.380889,
+    "funding": { "type": "Seed", "amount": "$1.3M" }
+  },
+  {
+    "name": "Familiar Labs",
+    "domain": "thefamiliarlab.com",
+    "lat": 43.658515, "lng": -79.35198,
+    "funding": { "type": "Seed", "amount": "$10M CAD" }
+  },
+  {
+    "name": "Runneth by Motion",
+    "domain": "runneth.com",
+    "lat": 43.650303, "lng": -79.3807,
+    "funding": { "type": "Series B", "amount": "$30M" }
+  },
+  {
+    "name": "Hypercare",
+    "domain": "hypercare.com",
+    "lat": 43.660355, "lng": -79.389191,
+    "funding": { "type": "Seed" }
+  },
+  {
+    "name": "Terminal",
+    "domain": "withterminal.com",
+    "lat": 43.64639, "lng": -79.38564,
+    "funding": { "type": "Series A", "amount": "$20M" }
   }
 ]
