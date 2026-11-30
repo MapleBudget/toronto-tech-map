@@ -646,5 +646,75 @@
     "domain": "withterminal.com",
     "lat": 43.64639, "lng": -79.38564,
     "funding": { "type": "Series A", "amount": "$20M" }
+  },
+  {
+    "name": "Top Hat",
+    "domain": "tophat.com",
+    "address": "151 Bloor St W, Toronto, ON",
+    "lat": 43.66861, "lng": -79.393141,
+    "funding": { "type": "Series E", "amount": "$130M" }
+  },
+  {
+    "name": "BenchSci",
+    "domain": "benchsci.com",
+    "address": "559 College St, Toronto, ON",
+    "lat": 43.655233, "lng": -79.412216,
+    "funding": { "type": "Series D", "amount": "C$95M" }
+  },
+  {
+    "name": "Deep Genomics",
+    "domain": "deepgenomics.com",
+    "address": "480 University Ave, Toronto, ON",
+    "lat": 43.655087, "lng": -79.389023,
+    "funding": { "type": "Series C", "amount": "$180M" }
+  },
+  {
+    "name": "TMS.ai by Rose Rocket",
+    "domain": "roserocket.com",
+    "address": "37 Front St E, Toronto, ON",
+    "lat": 43.64775, "lng": -79.37468,
+    "funding": { "type": "Series B", "amount": "$38M" }
+  },
+  {
+    "name": "Kepler Communications",
+    "domain": "kepler.space",
+    "address": "24 Ward St, Toronto, ON",
+    "lat": 43.66229, "lng": -79.44611,
+    "funding": { "type": "Series C", "amount": "$92M" }
+  },
+  {
+    "name": "Arteria AI",
+    "domain": "arteria.ai",
+    "address": "152 King St E, Toronto, ON",
+    "lat": 43.65072, "lng": -79.37173,
+    "funding": { "type": "Series B", "amount": "$30M" }
+  },
+  {
+    "name": "Blue J",
+    "domain": "bluej.com",
+    "address": "225 King St W, Toronto, ON",
+    "lat": 43.646808, "lng": -79.388089,
+    "funding": { "type": "Series E", "amount": "$176M" }
+  },
+  {
+    "name": "PocketHealth",
+    "domain": "pocket.health",
+    "address": "155 Queens Quay E, Toronto, ON",
+    "lat": 43.644225, "lng": -79.367013,
+    "funding": { "type": "Series B", "amount": "$33M" }
+  },
+  {
+    "name": "League",
+    "domain": "league.com",
+    "address": "225 King St W, Toronto, ON",
+    "lat": 43.646508, "lng": -79.388389,
+    "funding": { "type": "Series C", "amount": "$95M" }
+  },
+  {
+    "name": "Spellbook",
+    "domain": "spellbook.legal",
+    "address": "Near Union Station, Toronto, ON",
+    "lat": 43.644709, "lng": -79.380135,
+    "funding": { "type": "Series B", "amount": "$50M" }
   }
 ]
