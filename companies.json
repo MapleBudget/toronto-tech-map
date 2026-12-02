@@ -730,5 +730,11 @@
     "address": "8 Spadina Ave, Toronto, ON",
     "lat": 43.642983, "lng": -79.394527,
     "funding": { "type": "Bootstrapped" }
+  },
+  {
+    "name": "FishDog",
+    "domain": "fish.dog",
+    "lat": 43.651232, "lng": -79.376790,
+    "funding": { "type": "Pre-Seed", "amount": "$500K" }
   }
 ]
